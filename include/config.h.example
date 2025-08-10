@@ -1,0 +1,23 @@
+#ifndef LBL_CONFIG_H
+#define LBL_CONFIG_H
+
+#define WIFI_SSID "<your ssid>"
+#define WIFI_PASSWORD "<your password>"
+
+#define DEBUG
+#define HOST "<your host>"
+#define PORT 80
+#define API_KEY "<your api key>"
+#define JOB_TIMEOUT 30000
+
+#ifdef DEBUG
+#define DEBUG_PRINT(...) Serial.print(__VA_ARGS__)
+#define DEBUG_PRINTLN(...) Serial.println(__VA_ARGS__)
+#define DEBUG_PRINTF(...) Serial.printf(__VA_ARGS__)
+#else
+#define DEBUG_PRINT(...)
+#define DEBUG_PRINTLN(...)
+#define DEBUG_PRINTF(...)
+#endif
+
+#endif
